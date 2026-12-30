@@ -59,6 +59,18 @@ export async function POST(request: NextRequest) {
     const timestamp = new Date().toISOString();
 
     if (data.id) {
+      // Look up the current publish date so edits to a published post keep it
+      const { data: existingBlog, error: existingError } = await (supabase as any)
+        .from('blogs')
+        .select('publishedAt')
+        .eq('id', data.id)
+        .maybeSingle();
+
+      if (existingError) {
+        console.error('Error reading blog before update:', existingError);
+        return NextResponse.json({ error: 'Failed to update blog' }, { status: 500 });
+      }
+
       // Update existing blog
       const updateData: {
         title: string;
@@ -88,9 +100,10 @@ export async function POST(request: NextRequest) {
         status: data.status,
         updatedAt: timestamp,
         // Set publishedAt only if publishing for the first time
-        ...(data.status === 'published' && {
-          publishedAt: timestamp,
-        }),
+        ...(data.status === 'published' &&
+          !existingBlog?.publishedAt && {
+            publishedAt: timestamp,
+          }),
       };
 
       const { data: updatedBlog, error } = await (supabase as any)
