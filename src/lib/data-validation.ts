@@ -8,7 +8,7 @@ import { z } from 'zod';
 export const skillSchema = z.object({
   name: z.string().min(1).max(100),
   icon: z.string().min(1).max(50),
-  category: z.enum(['frontend', 'backend', 'tools', 'other']),
+  category: z.enum(['ai', 'frontend', 'backend', 'tools', 'other']),
 });
 
 export const projectSchema = z.object({
@@ -60,8 +60,6 @@ export const personalInfoSchema = z.object({
   timezone: z.string().min(1).max(100),
   bio: z.string().min(1).max(2000),
   shortBio: z.string().min(1).max(500),
-  availability: z.enum(['available', 'busy', 'not-available']),
-  availabilityText: z.string().min(1).max(200),
   resumeUrl: z.string().url().max(500).optional(),
   avatarUrl: z.string().min(1).max(500),
 });

@@ -5,21 +5,12 @@ import AboutPageClient from './about-client';
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Learn more about my background, skills, experience, and what drives me as a frontend developer. Discover my journey in web development, technical expertise, and professional experience.',
-  keywords: [
-    'About Developer',
-    'Frontend Developer',
-    'Web Developer Experience',
-    'UX Designer',
-    'UI Designer',
-    'Software Engineer Background',
-    'Developer Skills',
-    'Professional Experience',
-  ],
+    'Product engineer with a background in UX design and Angular. Read about my experience, my skills and how I got here.',
+  keywords: ['Hassan Tayyab', 'Product Engineer', 'UX Design', 'Angular', 'AI Agents'],
   openGraph: {
     title: `About | ${siteConfig.name}`,
     description:
-      'Learn more about my background, skills, experience, and what drives me as a frontend engineer.',
+      'Product engineer with a background in UX design and Angular. Read about my experience, my skills and how I got here.',
     url: `${siteConfig.url}/about`,
     type: 'profile',
     images: [siteConfig.ogImage],
@@ -27,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `About | ${siteConfig.name}`,
-    description: 'Learn more about my background, skills, and experience.',
+    description: 'Product engineer with a background in UX design and Angular. Read about my experience, my skills and how I got here.',
     images: [siteConfig.ogImage],
   },
   alternates: {

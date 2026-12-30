@@ -14,8 +14,8 @@ export const BentoGrid = memo(function BentoGrid({ children, className }: BentoG
     <div
       className={cn(
         'grid gap-4 w-full',
-        'grid-cols-1 md:grid-cols-4 lg:grid-cols-12',
-        'auto-rows-auto md:grid-rows-[repeat(4,1fr)]',
+        'grid-cols-1 md:grid-cols-2 lg:grid-cols-12',
+        'auto-rows-auto lg:grid-rows-[repeat(4,1fr)]',
         className,
       )}
     >
@@ -41,25 +41,25 @@ export const BentoCell = memo(function BentoCell({
   rowSpan = 1,
 }: BentoCellProps) {
   const colSpanClasses: Record<number, string> = {
-    1: 'col-span-1',
-    2: 'col-span-1 md:col-span-2',
-    3: 'col-span-1 md:col-span-3',
-    4: 'col-span-1 md:col-span-4',
-    5: 'col-span-1 md:col-span-5',
-    6: 'col-span-1 md:col-span-6',
-    7: 'col-span-1 md:col-span-7',
-    8: 'col-span-1 md:col-span-8',
-    9: 'col-span-1 md:col-span-9',
-    10: 'col-span-1 md:col-span-10',
-    11: 'col-span-1 md:col-span-11',
-    12: 'col-span-1 md:col-span-12',
+    1: 'lg:col-span-1',
+    2: 'lg:col-span-2',
+    3: 'lg:col-span-3',
+    4: 'lg:col-span-4',
+    5: 'lg:col-span-5',
+    6: 'lg:col-span-6',
+    7: 'lg:col-span-7',
+    8: 'lg:col-span-8',
+    9: 'lg:col-span-9',
+    10: 'lg:col-span-10',
+    11: 'lg:col-span-11',
+    12: 'lg:col-span-12',
   };
 
   const rowSpanClasses: Record<number, string> = {
-    1: 'row-span-1',
-    2: 'row-span-1 md:row-span-2',
-    3: 'row-span-1 md:row-span-3',
-    4: 'row-span-1 md:row-span-4',
+    1: 'lg:row-span-1',
+    2: 'lg:row-span-2',
+    3: 'lg:row-span-3',
+    4: 'lg:row-span-4',
   };
 
   return (

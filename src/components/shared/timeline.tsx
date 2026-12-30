@@ -39,7 +39,7 @@ export function Timeline({ experiences }: TimelineProps) {
             >
               {/* Date */}
               <div className='text-sm text-muted-foreground mb-2'>
-                {experience.startDate} — {experience.endDate}
+                {experience.startDate} to {experience.endDate}
               </div>
 
               {/* Title and company */}

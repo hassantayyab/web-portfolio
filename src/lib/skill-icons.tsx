@@ -1,3 +1,4 @@
+import { Bot, Workflow } from 'lucide-react';
 import { IconType } from 'react-icons';
 import * as SimpleIcons from 'react-icons/si';
 
@@ -23,7 +24,9 @@ export const getSkillIcon = (iconName: string): IconType => {
     vscode: SimpleIcons.SiCoder, // VS Code doesn't have specific icon, using Coder as fallback
     vercel: SimpleIcons.SiVercel,
     'ux-design': SimpleIcons.SiFigma,
-    ai: SimpleIcons.SiOpenai,
+    'claude-code': SimpleIcons.SiClaude,
+    'ai-agents': Bot as IconType,
+    automation: Workflow as IconType,
   };
 
   // Convert icon name to lowercase and handle variations

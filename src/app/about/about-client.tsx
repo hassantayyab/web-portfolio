@@ -12,6 +12,7 @@ import { useMemo } from 'react';
 export default function AboutPageClient() {
   const skillsByCategory = useMemo(
     () => ({
+      ai: skills.filter((s) => s.category === 'ai'),
       frontend: skills.filter((s) => s.category === 'frontend'),
       backend: skills.filter((s) => s.category === 'backend'),
       tools: skills.filter((s) => s.category === 'tools'),
@@ -60,6 +61,24 @@ export default function AboutPageClient() {
         <h2 className='text-h2 font-semibold mb-4 sm:mb-5 md:mb-6'>Skills & Technologies</h2>
 
         <div className='space-y-5 sm:space-y-6'>
+          {/* AI */}
+          <div>
+            <h3 className='text-sm font-medium text-muted-foreground uppercase tracking-wider mb-2 sm:mb-3'>
+              AI
+            </h3>
+            <div className='flex flex-wrap gap-1.5 sm:gap-2'>
+              {skillsByCategory.ai.map((skill) => (
+                <Badge
+                  key={skill.name}
+                  variant='secondary'
+                  className='px-3 sm:px-4 py-1.5 sm:py-2 text-sm bg-white/5 hover:bg-white/10 transition-colors'
+                >
+                  {skill.name}
+                </Badge>
+              ))}
+            </div>
+          </div>
+
           {/* Frontend */}
           <div>
             <h3 className='text-sm font-medium text-muted-foreground uppercase tracking-wider mb-2 sm:mb-3'>
@@ -146,7 +165,7 @@ export default function AboutPageClient() {
               <div className='flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-2'>
                 <h3 className='text-base sm:text-lg font-semibold'>{edu.degree}</h3>
                 <span className='text-sm text-muted-foreground'>
-                  {edu.startDate} — {edu.endDate}
+                  {edu.startDate} to {edu.endDate}
                 </span>
               </div>
               <p className='text-sm sm:text-base text-primary mb-1'>{edu.school}</p>

@@ -74,6 +74,7 @@ export default function ContactPageClient() {
                   href={link.url}
                   target='_blank'
                   rel='noopener noreferrer'
+                  aria-label={link.name}
                   initial={{ opacity: 0, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.3, delay: 0.15 + index * 0.05 }}
@@ -86,7 +87,7 @@ export default function ContactPageClient() {
                   {Icon && (
                     <Icon className='w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors' />
                   )}
-                  {link.name && (
+                  {link.name && link.icon !== 'x' && (
                     <span className='text-sm font-medium text-muted-foreground group-hover:text-foreground transition-colors'>
                       {link.name}
                     </span>

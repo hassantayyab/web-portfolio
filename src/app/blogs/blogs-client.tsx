@@ -14,7 +14,7 @@ export default function BlogsClient({ blogs }: BlogsClientProps) {
   return (
     <PageLayout
       title='Blogs'
-      description='Thoughts on web development, design, and technology. Join me as I share insights and learnings from my journey.'
+      description='What I learn while building products with AI agents, Angular and UX design.'
       maxWidth='7xl'
       titleClassName='text-[40px]'
     >

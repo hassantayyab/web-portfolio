@@ -5,22 +5,12 @@ import ProjectsPageClient from './projects-client';
 export const metadata: Metadata = {
   title: 'Projects',
   description:
-    'Explore my portfolio of web development projects, from frontend applications to open source contributions. Built with modern technologies like React, Next.js, TypeScript, and Node.js.',
-  keywords: [
-    'Web Development Projects',
-    'React Projects',
-    'Next.js Projects',
-    'Angular Projects',
-    'NestJS Projects',
-    'Frontend Projects',
-    'Portfolio Projects',
-    'Open Source',
-    'Web Applications',
-  ],
+    'Projects by Hassan Tayyab, a product engineer working across UX design, Angular and AI.',
+  keywords: ['Product Engineer', 'Angular Projects', 'AI Projects', 'UX Design Projects', 'Portfolio'],
   openGraph: {
     title: `Projects | ${siteConfig.name}`,
     description:
-      'Explore my portfolio of web development projects, from full-stack applications to open source contributions.',
+      'Projects by Hassan Tayyab, a product engineer working across UX design, Angular and AI.',
     url: `${siteConfig.url}/projects`,
     type: 'website',
     images: [siteConfig.ogImage],
@@ -28,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `Projects | ${siteConfig.name}`,
-    description: 'Explore my portfolio of web development projects.',
+    description: 'Projects by Hassan Tayyab, a product engineer working across UX design, Angular and AI.',
     images: [siteConfig.ogImage],
   },
   alternates: {

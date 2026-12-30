@@ -12,7 +12,7 @@ export function ContactCell() {
       href='/contact'
       aria-label="Contact me - Let's work together"
       className={cn(
-        'relative min-h-[250px] md:min-h-0 h-full w-full flex flex-col justify-center items-center p-6 md:p-8 overflow-y-auto cursor-pointer text-left',
+        'relative min-h-[250px] lg:min-h-0 h-full w-full flex flex-col justify-center items-center p-6 md:p-8 overflow-y-auto cursor-pointer text-left',
         'group transition-all duration-300',
         'shadow-lg shadow-primary/10 hover:shadow-xl hover:shadow-primary/20 hover:scale-[1.01]',
         'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background rounded-2xl',

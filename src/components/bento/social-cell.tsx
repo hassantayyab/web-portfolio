@@ -43,12 +43,11 @@ export function SocialCell() {
                 className='w-4 h-4 sm:w-5 sm:h-5 text-muted-foreground group-hover:text-primary transition-colors'
                 aria-hidden='true'
               />
-              {link.name && (
+              {link.name && link.icon !== 'x' && (
                 <span className='text-sm font-medium text-muted-foreground group-hover:text-foreground transition-colors tracking-wider'>
                   {link.name}
                 </span>
               )}
-              {!link.name && <span className='sr-only'>{accessibleName}</span>}
             </motion.a>
           );
         })}
