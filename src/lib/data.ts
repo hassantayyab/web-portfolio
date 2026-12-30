@@ -2,15 +2,13 @@ import { Blog, Education, Experience, PersonalInfo, Project, Skill, SocialLink }
 
 export const personalInfo: PersonalInfo = {
   name: 'Hassan Tayyab',
-  title: 'Senior Angular Engineer',
+  title: 'Product Engineer',
   email: 'hassandogar9@gmail.com',
   location: 'Munich, Germany',
   timezone: 'CET (UTC+1)',
-  bio: 'Frontend engineer skilled in Angular, with a strong background in UX design. I build clean, scalable web applications fast using AI-assisted development and a user-centered mindset. Passionate about crafting intuitive interfaces, smooth interactions, and delivering high-quality frontend experiences end-to-end.',
+  bio: "I take features from design to shipped code with AI agents, and I check the work at every step. I come from UX design and Angular, so I care about how a product feels as much as how it's built.",
   shortBio:
-    'Angular engineer with a strong UX design background, building fast, intuitive web apps using AI-assisted development and a user-centered mindset.',
-  availability: 'available',
-  availabilityText: 'Open to new opportunities',
+    'Product engineer taking features from design to shipped code with AI agents. Background in UX design and Angular.',
   resumeUrl:
     'https://docs.google.com/document/d/1ZkWMsLCwD5_SHPuQquWmxDJcrKGafqUVjUq25bus5zI/edit?usp=sharing',
   avatarUrl: '/hassan-black.PNG',
@@ -24,7 +22,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     name: 'YouTube',
-    url: 'https://www.youtube.com/@HassanTDogar',
+    url: 'https://www.youtube.com/@hassantayyabbuilds',
     icon: 'youtube',
   },
   {
@@ -33,6 +31,7 @@ export const socialLinks: SocialLink[] = [
     icon: 'linkedin',
   },
   {
+    name: 'X',
     url: 'https://x.com/htdogar',
     icon: 'x',
   },
@@ -44,6 +43,11 @@ export const socialLinks: SocialLink[] = [
 ];
 
 export const skills: Skill[] = [
+  // AI
+  { name: 'Claude Code', icon: 'claude-code', category: 'ai' },
+  { name: 'AI agents', icon: 'ai-agents', category: 'ai' },
+  { name: 'Automation', icon: 'automation', category: 'ai' },
+
   // Frontend
   { name: 'Angular', icon: 'angular', category: 'frontend' },
   { name: 'NgRx', icon: 'ngrx', category: 'frontend' },
@@ -70,40 +74,26 @@ export const skills: Skill[] = [
 
   // Other
   { name: 'UX Design', icon: 'ux-design', category: 'other' },
-  { name: 'AI-assisted development', icon: 'ai', category: 'other' },
   { name: 'User-centered design', icon: 'user-centered', category: 'other' },
 ];
 
 export const projects: Project[] = [
   {
-    id: 'rosen-justice',
-    title: 'Rosen Justice',
-    description: 'AI-powered legal case management with automated billing and insights.',
-    longDescription:
-      'Built a frontend legal platform with AI case insights, automated time tracking, budget forecasting, and client comms to cut prep time by 40% and lift satisfaction by 85%.',
-    image: '/work/rosen-justice.png',
-    technologies: ['React', 'Node.js', 'JavaScript', 'PostgreSQL', 'OpenAI API', 'Stripe'],
-    liveUrl: 'https://rosenjustice.com/',
-    year: '2024',
-  },
-  {
     id: 'launchister',
     title: 'Launchister',
     description: 'Viral waitlist builder with built-in referrals and analytics.',
     longDescription:
-      'Shipped a waitlist SaaS where users spin up branded pages in minutes, track referrals, and manage growth analytics. Powers 10k+ waitlists and 500k subscribers with a 3.2x average referral multiplier.',
+      'Shipped a waitlist SaaS where users spin up branded pages in minutes, track referrals, and manage growth analytics.',
     image: '/work/launchister.png',
     technologies: ['Next.js 14', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Stripe'],
-    liveUrl: 'https://www.launchister.online/',
     year: '2025',
-    featured: true,
   },
   {
     id: 'launchkit',
     title: 'LaunchKit',
     description: 'AI business assistant suite with 46+ specialized tools.',
     longDescription:
-      'Built an AI platform of specialized assistants for marketing, strategy, and growth tasks with real-time streaming responses and prompt-engineered workflows. Rated 4.9/5 by thousands of entrepreneurs.',
+      'Built an AI platform of specialized assistants for marketing, strategy, and growth tasks with real-time streaming responses and prompt-engineered workflows.',
     image: '/work/launchkit.png',
     technologies: [
       'Angular 20',
@@ -116,13 +106,14 @@ export const projects: Project[] = [
     ],
     liveUrl: 'https://launchkit.help/',
     year: '2025',
+    featured: true,
   },
   {
     id: 'orderflow',
     title: 'OrderFlow',
-    description: 'Restaurant order management redesign that cut lookup time by 60%.',
+    description: 'Restaurant order management redesign for busy kitchen teams.',
     longDescription:
-      'Redesigned the SaaS web app with a two-column layout, clearer hierarchy, and consolidated workflows so kitchen teams spot and fulfill orders faster while reducing mistakes by half.',
+      'Redesigned the SaaS web app with a two-column layout, clearer hierarchy, and consolidated workflows so kitchen teams can find and fulfill orders more easily.',
     image: '/work/restaurant-order-management-system.png',
     technologies: ['Figma', 'Adobe Creative Suite', 'Miro', 'Principle', 'InVision'],
     year: '2024',
@@ -132,7 +123,7 @@ export const projects: Project[] = [
     title: 'ShopConnect',
     description: 'Bilingual shopping community app redesign with gamified engagement.',
     longDescription:
-      'Overhauled a Hong Kong shopping community app with gamification, bilingual support, and streamlined navigation, boosting engagement by 65% and retention by 55%.',
+      'Overhauled a Hong Kong shopping community app with gamification, bilingual support, and simpler navigation.',
     image: '/work/brandon.png',
     technologies: ['Figma', 'Adobe Creative Suite', 'Principle', 'InVision', 'Sketch', 'Zeplin'],
     year: '2024',
@@ -142,21 +133,18 @@ export const projects: Project[] = [
     title: 'Lequizo',
     description: 'Gamified UX design learning platform with adaptive quizzes.',
     longDescription:
-      'Created a Duolingo-style UX learning experience with bite-sized lessons, adaptive quizzes, and community features achieving a 90% course completion rate across 25k users.',
+      'Created a Duolingo-style UX learning experience with bite-sized lessons, adaptive quizzes, and community features.',
     image: '/work/lequizo.png',
     technologies: ['Next.js', 'Tailwind CSS', 'Shadcn UI', 'TypeScript', 'Supabase', 'Stripe'],
-    liveUrl: 'https://lequizo.com/',
     year: '2025',
-    featured: true,
   },
   {
     id: 'salah-pal',
     title: 'Salah Pal',
     description: 'Smart prayer companion with offline times, Qibla AR, and reminders.',
     longDescription:
-      'Built a culturally sensitive prayer app with GPS-accurate times, 3D Qibla compass, offline support, and educational content, reaching 1M+ downloads and a 4.8/5 rating.',
+      'Built a culturally sensitive prayer app with GPS-accurate times, 3D Qibla compass, offline support, and educational content.',
     image: '/work/salah-pal.png',
-    liveUrl: 'https://www.salahpal.online/',
     technologies: ['React Native', 'Python', 'PostgreSQL', 'AWS', 'MapBox API'],
     year: '2024',
   },
@@ -165,7 +153,7 @@ export const projects: Project[] = [
     title: 'Appointments System',
     description: 'Flexible scheduling for linking diverse objects on a visual board.',
     longDescription:
-      'Designed multi-object appointment flows with customizable types, timezone awareness, and clear labeling, raising scheduling flexibility by 75% and satisfaction by 80%.',
+      'Designed multi-object appointment flows with customizable types, timezone awareness, and clear labeling.',
     image: '/work/appointments.png',
     technologies: ['Figma', 'Adobe Creative Suite', 'Miro', 'UserTesting', 'Principle', 'InVision'],
     year: '2024',
@@ -175,7 +163,7 @@ export const projects: Project[] = [
     title: 'Open Process Ventures',
     description: 'Web3 incubator platform for startup onboarding and investor matching.',
     longDescription:
-      'Built a full-stack platform with startup screening, mentor/investor matching, tokenomics modeling, and blockchain-powered governance, facilitating $25M+ in funding for 50+ startups.',
+      'Built a full-stack platform with startup screening, mentor/investor matching, tokenomics modeling, and blockchain-powered governance.',
     image: '/work/open-process-ventures.png',
     technologies: [
       'Next.js',
@@ -188,13 +176,14 @@ export const projects: Project[] = [
     ],
     liveUrl: 'https://www.openprocessventures.com/',
     year: '2023',
+    featured: true,
   },
   {
     id: 'workforce-management',
     title: 'Workforce Management',
     description: 'Visual scheduling board for dispatchers with timeline planning.',
     longDescription:
-      'Designed a customizable timeline board with grouping, planning mode, and drag-and-drop adjustments that boosted planning efficiency by 60% and adoption to 95% in the first month.',
+      'Designed a customizable timeline board with grouping, planning mode, and drag-and-drop adjustments.',
     image: '/work/workforce-scheduling.png',
     technologies: ['Figma', 'Adobe Creative Suite', 'Miro', 'UserTesting', 'Principle', 'InVision'],
     year: '2024',
@@ -204,7 +193,7 @@ export const projects: Project[] = [
     title: 'Kuiqlee',
     description: 'AI-powered Chrome extension that transforms webpages into digestible summaries.',
     longDescription:
-      'Built a Chrome extension with AI-powered content summarization that generates 5 different summary formats (TLDR, Detailed, ELI15, Concepts, Actions) in under 10 seconds. Features persistent local storage, privacy-first design with no data collection, and educational focus for students and professionals.',
+      'Built a Chrome extension with AI-powered content summarization that generates 5 different summary formats (TLDR, Detailed, ELI15, Concepts, Actions). Features persistent local storage, privacy-first design with no data collection, and educational focus for students and professionals.',
     image: '/work/kuiqlee.png',
     technologies: [
       'Chrome Extension API',
@@ -213,9 +202,7 @@ export const projects: Project[] = [
       'AI/ML',
       'Local Storage API',
     ],
-    liveUrl: 'https://www.kuiqlee.com/',
     year: '2025',
-    featured: true,
   },
   {
     id: 'angular-ai-kit',

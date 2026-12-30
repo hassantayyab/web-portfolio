@@ -13,22 +13,14 @@ export const revalidate = 0;
 export const metadata: Metadata = {
   title: 'Blogs',
   description:
-    'Read my latest articles about web development, design, and technology. Insights on React, Next.js, TypeScript, and modern web development practices.',
-  keywords: [
-    'blog',
-    'web development',
-    'react',
-    'nextjs',
-    'typescript',
-    'programming',
-    'software engineering',
-  ],
+    'Articles by Hassan Tayyab, a product engineer, about building with AI agents, Angular and UX design.',
+  keywords: ['AI Agents', 'Claude Code', 'Angular', 'UX Design', 'Product Engineering'],
   alternates: {
     canonical: `${baseUrl}/blogs`,
   },
   openGraph: {
     title: 'Blogs | Hassan Tayyab',
-    description: 'Read my latest articles about web development, design, and technology.',
+    description: 'Articles by Hassan Tayyab, a product engineer, about building with AI agents, Angular and UX design.',
     url: `${baseUrl}/blogs`,
     siteName: 'Hassan Tayyab',
     type: 'website',
@@ -37,7 +29,7 @@ export const metadata: Metadata = {
         url: `${baseUrl}/og.png`,
         width: 1200,
         height: 630,
-        alt: 'Hassan Tayyab - Angular Engineer',
+        alt: 'Hassan Tayyab - Product Engineer',
       },
     ],
   },
@@ -46,7 +38,7 @@ export const metadata: Metadata = {
     site: '@htdogar',
     creator: '@htdogar',
     title: 'Blogs | Hassan Tayyab',
-    description: 'Read my latest articles about web development, design, and technology.',
+    description: 'Articles by Hassan Tayyab, a product engineer, about building with AI agents, Angular and UX design.',
     images: [`${baseUrl}/og.png`],
   },
 };

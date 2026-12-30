@@ -14,7 +14,7 @@ export interface Project {
 export interface Skill {
   name: string;
   icon: string;
-  category: 'frontend' | 'backend' | 'tools' | 'other';
+  category: 'ai' | 'frontend' | 'backend' | 'tools' | 'other';
 }
 
 export interface SocialLink {
@@ -53,8 +53,6 @@ export interface PersonalInfo {
   timezone: string;
   bio: string;
   shortBio: string;
-  availability: 'available' | 'busy' | 'not-available';
-  availabilityText: string;
   resumeUrl?: string;
   avatarUrl: string;
 }

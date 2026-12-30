@@ -60,7 +60,7 @@ function generateRSS(blogs: Blog[], baseUrl: string): string {
   <channel>
     <title>Hassan Tayyab - Blog</title>
     <link>${baseUrl}/blogs</link>
-    <description>Articles about web development, design, and technology by Hassan Tayyab</description>
+    <description>Articles by Hassan Tayyab, a product engineer, about building with AI agents, Angular and UX design.</description>
     <language>en-us</language>
     <lastBuildDate>${latestBlogDate}</lastBuildDate>
     <atom:link href="${baseUrl}/blogs/rss.xml" rel="self" type="application/rss+xml" />

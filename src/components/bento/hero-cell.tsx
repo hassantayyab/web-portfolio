@@ -15,7 +15,7 @@ const FAST_DELAYS = {
 };
 
 // Skills to display in hero section - defined outside component to avoid recreation
-const VIEWABLE_SKILLS = ['angular', 'ngrx', 'tailwind', 'typescript', 'ux-design'] as const;
+const VIEWABLE_SKILLS = ['claude-code', 'ai-agents', 'angular', 'typescript', 'ux-design'] as const;
 
 export function HeroCell() {
   const prefersReducedMotion = useReducedMotion();
@@ -53,13 +53,13 @@ export function HeroCell() {
       />
 
       {/* Scrollable content wrapper */}
-      <div className='relative z-10 h-full flex flex-col justify-between p-4 sm:p-6 md:p-8 overflow-y-auto'>
+      <div className='relative z-10 h-full flex flex-col justify-between p-4 sm:p-6 2xl:p-8 short:px-5 short:py-4 overflow-y-auto'>
         <div>
           {/* Greeting */}
           <motion.p
             {...fadeUp}
             transition={prefersReducedMotion ? undefined : { duration: 0.4, delay: FAST_DELAYS.INITIAL }}
-            className='text-sm md:text-base text-muted-foreground font-medium mb-2'
+            className='text-sm md:text-base text-muted-foreground font-medium mb-2 short:mb-0 short:text-sm'
           >
             Hello, I&apos;m
           </motion.p>
@@ -68,7 +68,7 @@ export function HeroCell() {
           <motion.h1
             {...fadeUp}
             transition={prefersReducedMotion ? undefined : { duration: 0.4, delay: FAST_DELAYS.SHORT }}
-            className='text-display font-bold mb-3 tracking-tight wrap-break-word'
+            className='text-display font-bold mb-3 short:mb-1 short:text-4xl tracking-tight wrap-break-word'
           >
             {personalInfo.name}
           </motion.h1>
@@ -77,7 +77,7 @@ export function HeroCell() {
           <motion.div
             {...fadeUp}
             transition={prefersReducedMotion ? undefined : { duration: 0.4, delay: FAST_DELAYS.MEDIUM }}
-            className='flex flex-wrap gap-2 text-lg md:text-xl lg:text-2xl text-primary'
+            className='flex flex-wrap gap-2 text-lg md:text-xl lg:text-2xl short:text-xl text-primary'
           >
             {words.map((word, index) => (
               <motion.span
@@ -97,7 +97,7 @@ export function HeroCell() {
           <motion.p
             {...fadeIn}
             transition={prefersReducedMotion ? undefined : { duration: 0.4, delay: 0.35 }}
-            className='my-4 text-base sm:text-lg text-muted-foreground/80 sm:max-w-xl text-pretty'
+            className='my-4 short:my-2 text-base sm:text-lg md:text-base 2xl:text-lg short:text-sm short:leading-normal text-muted-foreground/80 sm:max-w-xl text-pretty'
           >
             {personalInfo.bio}
           </motion.p>
@@ -107,7 +107,7 @@ export function HeroCell() {
         <motion.div
           {...fadeUp}
           transition={prefersReducedMotion ? undefined : { duration: 0.4, delay: 0.4 }}
-          className='flex items-center gap-2 md:gap-3 lg:gap-4 flex-wrap mt-4 md:mt-0'
+          className='flex items-center gap-2 md:gap-1.5 2xl:gap-3 short:gap-1.5 flex-wrap mt-4 md:mt-0'
         >
           {displaySkills.map((skill, index) => {
             const IconComponent = getSkillIcon(skill.icon);
@@ -119,13 +119,13 @@ export function HeroCell() {
                 transition={
                   prefersReducedMotion ? undefined : { duration: 0.3, delay: 0.45 + index * FAST_DELAYS.STAGGER }
                 }
-                className='flex items-center gap-1.5 border border-white/15 px-2 py-1.5 sm:px-2.5 sm:py-1.5 md:px-3 md:py-2 rounded-lg bg-white/5 min-h-[36px]'
+                className='flex items-center gap-1.5 border border-white/15 px-2 py-1.5 sm:px-2.5 md:px-2 2xl:px-3 2xl:py-2 short:px-2 short:py-1 rounded-lg bg-white/5 min-h-[36px] short:min-h-7'
               >
                 <IconComponent
-                  className='w-3.5 h-3.5 sm:w-4 sm:h-4 md:w-5 md:h-5 text-muted-foreground shrink-0'
+                  className='w-3.5 h-3.5 sm:w-4 sm:h-4 md:w-3.5 md:h-3.5 2xl:w-5 2xl:h-5 short:w-3.5 short:h-3.5 text-muted-foreground shrink-0'
                   aria-hidden='true'
                 />
-                <span className='text-sm md:text-sm text-muted-foreground/80 font-medium'>{skill.name}</span>
+                <span className='text-sm md:text-xs 2xl:text-sm short:text-xs text-muted-foreground/80 font-medium whitespace-nowrap'>{skill.name}</span>
               </motion.div>
             );
           })}
