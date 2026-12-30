@@ -37,7 +37,7 @@ export function HeroCell() {
     : { initial: { opacity: 0, scale: 0.8 }, animate: { opacity: 1, scale: 1 } };
 
   return (
-    <div className='relative min-h-[400px] md:min-h-0 md:h-full overflow-hidden'>
+    <div className='relative min-h-[400px] lg:min-h-0 h-full overflow-hidden'>
       {/* Background gradient */}
       <div className='absolute inset-0 bg-linear-to-br from-primary/10 via-transparent to-transparent opacity-50' />
 

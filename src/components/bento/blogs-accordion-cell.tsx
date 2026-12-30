@@ -63,7 +63,7 @@ export function BlogsAccordionCell() {
   };
 
   return (
-    <div className='grid grid-rows-[auto_1fr] min-h-[400px] md:min-h-0 h-full'>
+    <div className='grid grid-rows-[auto_1fr] min-h-[400px] lg:min-h-0 h-full'>
       {/* Header */}
       <motion.div
         initial={{ opacity: 0, y: -10 }}
