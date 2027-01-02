@@ -42,7 +42,7 @@ export function BlogsAccordionCell() {
   const fetchBlogs = async () => {
     setIsLoading(true);
     try {
-      const response = await fetch('/api/blogs?featured=true&limit=6&status=published');
+      const response = await fetch('/api/blogs?featured=true&limit=6');
 
       if (!response.ok) {
         throw new Error('Failed to fetch blogs');

@@ -7,7 +7,6 @@ import { createServerSupabaseClient } from '@/lib/supabase';
  * Query params:
  *  - featured: 'true' to get only featured blogs
  *  - limit: number of blogs to return
- *  - status: 'published' or 'draft' (defaults to 'published')
  *  - search: search query for title/excerpt/tags
  *  - tag: filter by tag
  *  - sort: 'latest' | 'oldest' | 'popular'
@@ -17,7 +16,6 @@ export async function GET(request: NextRequest) {
     const { searchParams } = new URL(request.url);
     const featured = searchParams.get('featured') === 'true';
     const limit = parseInt(searchParams.get('limit') || '100');
-    const status = searchParams.get('status') || 'published';
     const search = searchParams.get('search');
     const tag = searchParams.get('tag');
     const sort = searchParams.get('sort') || 'latest';
@@ -27,8 +25,9 @@ export async function GET(request: NextRequest) {
     // Build query
     let query = supabase.from('blogs').select('*');
 
-    // Filter by status
-    query = query.eq('status', status as 'draft' | 'published');
+    // This route is public, so it only ever returns published posts.
+    // The admin dashboard reads drafts through /api/blogs/auth/list.
+    query = query.eq('status', 'published');
 
     // Filter by featured
     if (featured) {
